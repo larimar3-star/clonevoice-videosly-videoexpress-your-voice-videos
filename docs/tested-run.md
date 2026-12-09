@@ -1,6 +1,6 @@
 # What the test run confirmed (2026-12-04)
 
-One full run with real, signed-in accounts: a voice cloned in CloneVoice, two private silent clips made in VideoExpress, and one narrated, captioned 16:9 Videosly project in the cloned voice. The agent drove CloneVoice and VideoExpress in a browser and Videosly through its MCP tools.
+Historical test of the earlier pipeline (2026-12-04): a voice cloned in CloneVoice, two private silent clips made in VideoExpress, and one narrated, captioned 16:9 Videosly project in the cloned voice. The agent drove CloneVoice and VideoExpress in a browser and Videosly through its MCP tools. The test generated the start images inside VideoExpress; it does **not** verify creating/exporting images in Videosly or importing those exact images into VideoExpress. See the current [Videosly-first image handoff](../skills/clonevoice-videosly-videoexpress-your-voice-videos/references/videosly-image-first-flow.md), which remains **(to confirm in app)**.
 
 ## Confirmed
 
@@ -16,6 +16,7 @@ One full run with real, signed-in accounts: a voice cloned in CloneVoice, two pr
 | Longer films | Four films of 60 to 150 seconds built from uploaded clips (`lib:<id>`) were narrated in the same cloned voice through the same call. Three finished on the first attempt; one stalled while five videos overlapped and finished in about 2 minutes when resubmitted alone. A 60-second film (149 words) came out at 69 seconds, 1920×1088, with its MP4 rendered automatically. |
 ## Not covered by this run
 
+- **Videosly-first images.** No standalone Videosly image-generation/export step or VideoExpress imported-image/first-frame step was used. The test's VideoExpress image creation is not evidence for the revised flow.
 - **Attaching the MP3 by the agent.** The tester's clone already existed, so the agent reused it. In the browser used, the agent had no way to fill a file input, so attaching the file is written as a user step, together with the terms box.
 - **The Videosly browser fallback** (voice picker, connection setup screens). The connections were already in place and MCP did everything.
 - **`videosly_edit_video` operations** such as `change_voice` or replacing a clip.
