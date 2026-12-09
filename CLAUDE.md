@@ -1,7 +1,9 @@
-# Claude workflow instructions
+# Workflow instructions
 
-Use [PLAYBOOK.md](PLAYBOOK.md) for a production run, or use the packaged [skill](skills/clonevoice-videosly-videoexpress-your-voice-videos/SKILL.md) with its references. Begin with the user's MP3 and idea. Check that the current conversation exposes both browser control and working Videosly MCP tools.
+Use [PLAYBOOK.md](PLAYBOOK.md) for a production run and [SKILL.md](skills/clonevoice-videosly-videoexpress-your-voice-videos/SKILL.md) for app-specific controls.
 
-Clone the voice by browser at app.clonevoice.ai. Make the silent clips by browser at app.videoexpress.ai. Use Videosly MCP for connected media, composition, edits and delivery. If one operation is absent, automate just that operation at app.videosly.ai and return to MCP. The [browser fallback](skills/clonevoice-videosly-videoexpress-your-voice-videos/references/videosly-browser-fallback.md) describes the unverified voice picker and same-project recovery **(to confirm in app)**.
+Required flow: approve the narration and shots; create the source images in Videosly and save/export them; import those same images into VideoExpress and animate them as private silent clips; return the finished clips to Videosly and assemble them with the connected CloneVoice clone as narrator.
 
-Have the user handle passwords, keys, permission grants, consent, Terms, billing and user screens privately. Wait for narration approval before making the clips. If a private working narrator is needed to reach the editor, explain the possible extra revoicing usage at script approval and get explicit agreement first. Deliver only after verifying the intended clone. When asked only to change documentation, keep the work in the files.
+Videosly standalone still generation/export and VideoExpress imported still/first-frame selection are **(to confirm in app)**. Verify visible controls before any generation. The current MCP has no documented standalone image-generator/export action. Do not use `videosly_generate_video` as a narrated placeholder to extract images, and do not replace the supplied source images with VideoExpress-generated images. If either handoff is unavailable, stop and report the exact blocker.
+
+For final narration use `look.voice: "clonevoice:<numeric id>"`, using the numeric ID from the completed CloneVoice result block, not the UUID. Verify the clone is applied in the same final project; do not accept a default narrator. Keep sign-in, credentials, keys, consent, permissions, terms, billing and account screens with the user. Leave publishing, scheduling and deletion outside the job.

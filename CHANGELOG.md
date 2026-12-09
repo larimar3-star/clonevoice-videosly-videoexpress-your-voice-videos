@@ -26,3 +26,11 @@
 ## 0.1.0 (2026-12-04)
 
 - First draft of the MP3-to-video workflow, built from published guidance and read-only Videosly MCP calls.
+# 0.4.0 (2026-12-09, Videosly-first visual pipeline)
+
+- Reordered the requested flow: create and export scene stills in Videosly, animate those exact stills in VideoExpress, then assemble the returned clips in Videosly with the connected CloneVoice clone as narrator.
+- Updated the readme, playbook, system/compact prompts, skill, app references, setup instructions and example to match the three-stage handoff.
+- Marked standalone Videosly image generation/export and VideoExpress still import/first-frame selection **(to confirm in app)**. The old end-to-end run generated images in VideoExpress and does not validate these handoffs.
+- Added stop conditions so the agent reports missing app controls rather than substituting VideoExpress-generated images or a built-in narrator.
+
+This is a documentation revision; the new image-transfer route has not been live-tested.
