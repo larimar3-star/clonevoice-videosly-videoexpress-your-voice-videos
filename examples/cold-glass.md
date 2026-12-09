@@ -1,12 +1,12 @@
 # Why a cold glass gets wet
 
-**User brief** — “The attached MP3 is my voice. Make a 30-second, 16:9 faceless explainer about why the outside of a cold glass gets wet.”
+**User brief** — “I already have my voice clone. Make a 30-second, 16:9 faceless explainer about why the outside of a cold glass gets wet.”
 
-This is a worked production plan, with four shots, captions and no music. Runtime is a target until measured in the finished project. The IDs below are placeholders. No account assets were used.
+This is a worked production plan, with four shots, captions and no music. Runtime is a target until measured in the finished project. The IDs below are placeholders. No account assets were used. The revised image export/import controls remain **(to confirm in app)**.
 
 ## Voice and script approval
 
-Clone the user's MP3 by browser at app.clonevoice.ai, or reuse their finished clone, and note its numeric `id`. For this example, give the clone the nonpersonal label `Cold glass narrator` if naming is available. Resolve that exact clone in Videosly through its CloneVoice connection. This example follows the branch in which a nonsecret voice ID is available. If only the name is visible, use the [Videosly browser fallback](../skills/clonevoice-videosly-videoexpress-your-voice-videos/references/videosly-browser-fallback.md).
+Reuse the user's completed CloneVoice clone and note its numeric `id`. If no clone exists and the user provides their own MP3 or permission, follow the CloneVoice procedure. Resolve the exact clone through its Videosly connection. This example follows the branch where the numeric ID is available. If it cannot be verified, use the [Videosly browser fallback](../skills/clonevoice-videosly-videoexpress-your-voice-videos/references/videosly-browser-fallback.md); do not substitute a built-in narrator.
 
 Show these lines and wait for approval before making the shots.
 
@@ -17,47 +17,47 @@ Show these lines and wait for approval before making the shots.
 | S03 | 15–23 | When that air touches the cold glass, it cools. Some of its water vapor turns into liquid droplets on the glass. |
 | S04 | 23–30 | Wipe the outside dry and watch. As long as the glass stays cold, fresh drops can form. |
 
-## VideoExpress prompts
+## Videosly source-image prompts
 
-Use **Landscape 16:9**, private generation and **Video Only (No Sound)**. Select the start image before entering the motion prompt. The tag `GLASS-K4` identifies this example run. Choose a fresh tag for an actual run. No faces, captions baked into the footage, or spoken dialogue.
+Use Videosly's visible image-generation controls to create these four source stills in **Landscape 16:9**. Save/export each still. Standalone image creation/export is **(to confirm in app)**. The tag `GLASS-K4` identifies this example run; choose a fresh tag for an actual run. No faces, captions baked into the footage or spoken dialogue. Then import each still into VideoExpress and select that same still as the clip's first frame; this import/selection is also **(to confirm in app)**. VideoExpress adds motion only; it must not generate replacement source art. Keep gallery sharing off and use **Video Only (No Sound)**.
 
 ### S01 · 7 seconds
 
-**Image Prompt**
+**Videosly image prompt**
 
 `GLASS-K4 S01 T1 - Wide tabletop view in landscape. A clear straight-sided glass of ice water on a dark blue counter, side light from the left. The outside looks dry. Keep the lower quarter uncluttered.`
 
-**Video and Audio Prompt**
+**VideoExpress motion prompt**
 
 `GLASS-K4 S01 T1 - Lock the camera. Tiny beads appear on the outside of the glass above the waterline and catch the light. End with one bead in focus.`
 
 ### S02 · 8 seconds
 
-**Image Prompt**
+**Videosly image prompt**
 
 `GLASS-K4 S02 T1 - Side view of the same glass on the blue counter. Leave room beside it for a simple scientific illustration. Show a few widely spaced blue dots suspended in that empty space.`
 
-**Video and Audio Prompt**
+**VideoExpress motion prompt**
 
 `GLASS-K4 S02 T1 - Ease closer to the space beside the glass. Show the blue dots drifting independently as a diagram of invisible vapor. Keep the glass still and the air clear.`
 
 ### S03 · 8 seconds
 
-**Image Prompt**
+**Videosly image prompt**
 
 `GLASS-K4 S03 T1 - Macro side view of the same glass wall. On the air side of the glass show the same sparse blue diagram dots. Keep the ice visible through the wall.`
 
-**Video and Audio Prompt**
+**VideoExpress motion prompt**
 
 `GLASS-K4 S03 T1 - Hold the macro angle. Move a few dots toward the outside surface, then dissolve the diagram into a real bead of water on that surface. Keep the glass intact.`
 
 ### S04 · 7 seconds
 
-**Image Prompt**
+**Videosly image prompt**
 
 `GLASS-K4 S04 T1 - Return to the opening angle. The cold glass is beaded with water. A folded cloth is just touching the side. Only the cloth and fingertips enter the frame.`
 
-**Video and Audio Prompt**
+**VideoExpress motion prompt**
 
 `GLASS-K4 S04 T1 - The cloth wipes one band of glass dry and leaves the frame. Hold on the cleared band as new small droplets appear in a brief time-lapse.`
 
